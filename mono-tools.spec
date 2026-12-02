@@ -15,7 +15,7 @@ Version:	4.2
 Release:	4
 License:	GPLv2 and LGPLv2
 Group:		Development/Other
-Url:		https://www.go-mono.com
+Url:		https://www.mono-project.com/Main_Page/
 Source0:	http://download.mono-project.com/sources/%{name}/%{name}-%{version}.tar.gz
 Source100:	mono-tools.rpmlintrc
 BuildArch:	noarch
